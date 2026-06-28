@@ -1,5 +1,7 @@
 # mi-primer-repo
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 Repositorio de práctica creado con Claude Code.
 
 ## Descripción
